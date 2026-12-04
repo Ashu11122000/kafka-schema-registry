@@ -1,0 +1,28 @@
+{
+  "type": "record",
+  "name": "UserRegistration",
+  "namespace": "com.example.events",
+  "doc": "Schema for user registration events.",
+  "fields": [
+    {
+      "name": "userId",
+      "type": "string",
+      "doc": "Unique identifier for the user."
+    },
+    {
+      "name": "userEmail",
+      "type": "string",
+      "doc": "Email address of the registered user."
+    },
+    {
+      "name": "userName",
+      "type": "string",
+      "doc": "Full name of the user."
+    },
+    {
+      "name": "registeredAt",
+      "type": "string",
+      "doc": "ISO-8601 timestamp when the user registered."
+    }
+  ]
+}
